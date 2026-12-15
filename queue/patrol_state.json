@@ -185,9 +185,72 @@
         "rel_path": "contracts/src/memo/IMemo.sol"
       },
       "report_path": "reports/arc_high_report.md"
+    },
+    "hackerone_spotify": {
+      "name": "Spotify",
+      "github_repo": "https://github.com/backstage/backstage",
+      "pushed_at": "2026-12-15T19:05:00Z",
+      "last_scanned_utc": "2026-12-15T19:04:48.258420+00:00",
+      "findings_total": 7,
+      "critical_high": 5,
+      "top_finding": {
+        "pattern_id": "LEAK-01",
+        "cwe": "CWE-798",
+        "title": "Hardcoded Credential / Private Key Artifact",
+        "severity": "CRITICAL",
+        "file": "GoogleServiceAccountStrategy.ts",
+        "line": 36,
+        "description": "Repository artifact appears to contain a hardcoded private key or service token.",
+        "remediation": "Revoke exposed credentials immediately and load secrets only from environment/vaults.",
+        "snippet": "id\": \"key-id\",\n *       \"private_key\": \"----***REDACTED***\\n...\\n-----END PRIVATE KEY-----\\n\",\n *",
+        "rel_path": "plugins/kubernetes-backend/src/auth/GoogleServiceAccountStrategy.ts"
+      },
+      "report_path": "reports/spotify_critical_report.md"
+    },
+    "yeswehack_infomaniak-bug-bounty-program": {
+      "name": "Infomaniak Bug Bounty program",
+      "github_repo": "https://github.com/Infomaniak/desktop-kDrive",
+      "pushed_at": "2026-12-15T16:54:09Z",
+      "last_scanned_utc": "2026-12-15T19:04:48.258420+00:00",
+      "findings_total": 1,
+      "critical_high": 1,
+      "top_finding": {
+        "pattern_id": "WEB-01",
+        "cwe": "CWE-78",
+        "title": "Shell Execution / Command Injection Risk",
+        "severity": "HIGH",
+        "file": "translate_release_notes.py",
+        "line": 129,
+        "description": "Invoking a system shell with potentially untrusted arguments enables arbitrary command injection.",
+        "remediation": "Pass argument arrays with shell=False / execFile instead of shell strings.",
+        "snippet": "l\").unlink() # Remove english template\n\nsubprocess.run(['../../infomaniak-build-tools/encode.sh'], shell=True)\n\nusage = translator.get_usage()\nprint(",
+        "rel_path": "infomaniak-build-tools/translate_release_notes.py"
+      },
+      "report_path": "reports/infomaniak_bug_bounty_program_high_report.md"
+    },
+    "yeswehack_expressvpn-bug-bounty-program": {
+      "name": "ExpressVPN - Bug Bounty Program",
+      "github_repo": "https://github.com/expressvpn/lightway",
+      "pushed_at": "2026-12-15T09:31:20Z",
+      "last_scanned_utc": "2026-12-15T19:04:48.258420+00:00",
+      "findings_total": 1,
+      "critical_high": 1,
+      "top_finding": {
+        "pattern_id": "LEAK-01",
+        "cwe": "CWE-798",
+        "title": "Hardcoded Credential / Private Key Artifact",
+        "severity": "CRITICAL",
+        "file": "auth.rs",
+        "line": 253,
+        "description": "Repository artifact appears to contain a hardcoded private key or service token.",
+        "remediation": "Revoke exposed credentials immediately and load secrets only from environment/vaults.",
+        "snippet": "RSA_PUB`\n    const RSA_PRIV: &[u8] = br\"----***REDACTED***\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggS",
+        "rel_path": "lightway-server/src/auth.rs"
+      },
+      "report_path": "reports/expressvpn_-_bug_bounty_program_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-14T13:21:46.146576+00:00",
+  "last_patrol_utc": "2026-12-15T19:04:48.258420+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -296,6 +359,30 @@
       "last_probed_utc": "2026-12-14T13:21:46.146576+00:00",
       "subdomains": 5,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_superbet": {
+      "name": "Superbet",
+      "last_probed_utc": "2026-12-15T19:04:48.258420+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_seek": {
+      "name": "SEEK",
+      "last_probed_utc": "2026-12-15T19:04:48.258420+00:00",
+      "subdomains": 5,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_elastic": {
+      "name": "Elastic",
+      "last_probed_utc": "2026-12-15T19:04:48.258420+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
       "findings": 0,
       "report_path": ""
     }

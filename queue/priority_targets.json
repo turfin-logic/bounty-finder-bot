@@ -48,7 +48,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513974+00:00"
+    "last_seen": "2026-12-16T20:54:58.405400+00:00"
   },
   {
     "id": "bugcrowd_auth0-okta",
@@ -98,7 +98,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514013+00:00"
+    "last_seen": "2026-12-16T20:54:58.405444+00:00"
   },
   {
     "id": "bugcrowd_nord-security-mbb",
@@ -156,7 +156,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514029+00:00"
+    "last_seen": "2026-12-16T20:54:58.405461+00:00"
   },
   {
     "id": "bugcrowd_openai",
@@ -187,7 +187,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514045+00:00"
+    "last_seen": "2026-12-16T20:54:58.405477+00:00"
   },
   {
     "id": "bugcrowd_chime",
@@ -230,7 +230,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514058+00:00"
+    "last_seen": "2026-12-16T20:54:58.405493+00:00"
   },
   {
     "id": "bugcrowd_atlassian",
@@ -278,7 +278,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514110+00:00"
+    "last_seen": "2026-12-16T20:54:58.405553+00:00"
   },
   {
     "id": "bugcrowd_trello",
@@ -311,7 +311,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514123+00:00"
+    "last_seen": "2026-12-16T20:54:58.405569+00:00"
   },
   {
     "id": "hackerone_toolsforhumanity",
@@ -345,14 +345,14 @@
       "support.world.org",
       "support.worldcoin.com"
     ],
-    "response_efficiency": 94,
+    "response_efficiency": 95,
     "requires_kyc": false,
     "payout_wallet": {
       "network": "USD / Platform Escrow",
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513369+00:00"
+    "last_seen": "2026-12-16T20:54:58.404673+00:00"
   },
   {
     "id": "hackerone_coinbase",
@@ -391,7 +391,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513396+00:00"
+    "last_seen": "2026-12-16T20:54:58.404701+00:00"
   },
   {
     "id": "hackerone_cloudflare",
@@ -442,7 +442,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513425+00:00"
+    "last_seen": "2026-12-16T20:54:58.404731+00:00"
   },
   {
     "id": "hackerone_exodus",
@@ -508,7 +508,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513452+00:00"
+    "last_seen": "2026-12-16T20:54:58.404760+00:00"
   },
   {
     "id": "hackerone_okg",
@@ -539,7 +539,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513478+00:00"
+    "last_seen": "2026-12-16T20:54:58.404787+00:00"
   },
   {
     "id": "hackerone_vercel",
@@ -571,7 +571,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513503+00:00"
+    "last_seen": "2026-12-16T20:54:58.404813+00:00"
   },
   {
     "id": "hackerone_slack",
@@ -618,7 +618,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513529+00:00"
+    "last_seen": "2026-12-16T20:54:58.404840+00:00"
   },
   {
     "id": "hackerone_arc-bbp",
@@ -650,7 +650,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513551+00:00"
+    "last_seen": "2026-12-16T20:54:58.404889+00:00"
   },
   {
     "id": "hackerone_spotify",
@@ -701,7 +701,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513314+00:00"
+    "last_seen": "2026-12-16T20:54:58.404643+00:00"
   },
   {
     "id": "hackerone_airbnb",
@@ -758,7 +758,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513564+00:00"
+    "last_seen": "2026-12-16T20:54:58.404904+00:00"
   },
   {
     "id": "hackerone_eternal",
@@ -818,7 +818,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513578+00:00"
+    "last_seen": "2026-12-16T20:54:58.404919+00:00"
   },
   {
     "id": "hackerone_mercadolibre",
@@ -876,7 +876,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513591+00:00"
+    "last_seen": "2026-12-16T20:54:58.404935+00:00"
   },
   {
     "id": "hackerone_goldmansachs",
@@ -943,7 +943,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513617+00:00"
+    "last_seen": "2026-12-16T20:54:58.404966+00:00"
   },
   {
     "id": "hackerone_playtika",
@@ -993,7 +993,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513631+00:00"
+    "last_seen": "2026-12-16T20:54:58.404981+00:00"
   },
   {
     "id": "hackerone_khealth",
@@ -1037,7 +1037,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513685+00:00"
+    "last_seen": "2026-12-16T20:54:58.405040+00:00"
   },
   {
     "id": "hackerone_paypal",
@@ -1095,7 +1095,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513656+00:00"
+    "last_seen": "2026-12-16T20:54:58.405024+00:00"
   },
   {
     "id": "hackerone_flutteruki",
@@ -1154,14 +1154,14 @@
       "affiliatehub.skybet.com",
       "community.betfair.com"
     ],
-    "response_efficiency": 89,
+    "response_efficiency": 88,
     "requires_kyc": false,
     "payout_wallet": {
       "network": "USD / Platform Escrow",
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513671+00:00"
+    "last_seen": "2026-12-16T20:54:58.405056+00:00"
   },
   {
     "id": "hackerone_superbet",
@@ -1225,7 +1225,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513697+00:00"
+    "last_seen": "2026-12-16T20:54:58.405072+00:00"
   },
   {
     "id": "hackerone_crowdstrike",
@@ -1272,7 +1272,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513711+00:00"
+    "last_seen": "2026-12-16T20:54:58.405088+00:00"
   },
   {
     "id": "hackerone_grab",
@@ -1323,7 +1323,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513723+00:00"
+    "last_seen": "2026-12-16T20:54:58.405102+00:00"
   },
   {
     "id": "hackerone_stripe",
@@ -1367,7 +1367,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513736+00:00"
+    "last_seen": "2026-12-16T20:54:58.405117+00:00"
   },
   {
     "id": "hackerone_netflix",
@@ -1405,14 +1405,14 @@
       "ir.netflix.net",
       "netflixinvestor.com"
     ],
-    "response_efficiency": 91,
+    "response_efficiency": 92,
     "requires_kyc": false,
     "payout_wallet": {
       "network": "USD / Platform Escrow",
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513749+00:00"
+    "last_seen": "2026-12-16T20:54:58.405131+00:00"
   },
   {
     "id": "hackerone_reddit",
@@ -1462,7 +1462,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513763+00:00"
+    "last_seen": "2026-12-16T20:54:58.405146+00:00"
   },
   {
     "id": "hackerone_marriott",
@@ -1527,14 +1527,14 @@
       "marriottlearnourbrands.com",
       "meetings-excellence.marriott.com"
     ],
-    "response_efficiency": 97,
+    "response_efficiency": 96,
     "requires_kyc": false,
     "payout_wallet": {
       "network": "USD / Platform Escrow",
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513776+00:00"
+    "last_seen": "2026-12-16T20:54:58.405161+00:00"
   },
   {
     "id": "hackerone_moonpay",
@@ -1596,7 +1596,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513791+00:00"
+    "last_seen": "2026-12-16T20:54:58.405177+00:00"
   },
   {
     "id": "hackerone_spacexsi",
@@ -1644,7 +1644,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513805+00:00"
+    "last_seen": "2026-12-16T20:54:58.405193+00:00"
   },
   {
     "id": "hackerone_superhuman",
@@ -1691,7 +1691,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513818+00:00"
+    "last_seen": "2026-12-16T20:54:58.405211+00:00"
   },
   {
     "id": "hackerone_hilton",
@@ -1751,7 +1751,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513830+00:00"
+    "last_seen": "2026-12-16T20:54:58.405226+00:00"
   },
   {
     "id": "hackerone_indrive",
@@ -1800,7 +1800,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513843+00:00"
+    "last_seen": "2026-12-16T20:54:58.405242+00:00"
   },
   {
     "id": "hackerone_8x8-bounty",
@@ -1865,7 +1865,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513855+00:00"
+    "last_seen": "2026-12-16T20:54:58.405256+00:00"
   },
   {
     "id": "hackerone_vimeo",
@@ -1935,7 +1935,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513869+00:00"
+    "last_seen": "2026-12-16T20:54:58.405272+00:00"
   },
   {
     "id": "hackerone_fanduel",
@@ -1977,52 +1977,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513883+00:00"
-  },
-  {
-    "id": "hackerone_creditkarma",
-    "platform": "HackerOne",
-    "name": "Credit Karma",
-    "kind": "Web2 Bug Bounty",
-    "reward_pool_usd": 10000,
-    "currency": "USD",
-    "chain": "Web2 / API",
-    "status": "live",
-    "url": "https://hackerone.com/creditkarma",
-    "github_repo": null,
-    "wildcard_domains": [
-      "creditkarma.co.uk",
-      "creditkarma.ca",
-      "creditkarma.com"
-    ],
-    "in_scope_domains": [
-      "accounts.creditkarma.com",
-      "api.creditkarma.com",
-      "blog.creditkarma.com",
-      "com.creditkarma.mobile",
-      "com.creditkarma.mobile.international",
-      "support.creditkarma.ca",
-      "www.creditkarma.ca"
-    ],
-    "out_of_scope_domains": [
-      "appsflyer.com",
-      "crashlytics.com",
-      "help.creditkarma.com",
-      "www.creditkarma.com",
-      "socialverification.creditkarma.com",
-      "socialverification.stage.creditkarma.com",
-      "taplytics.com",
-      "tax.creditkarma.com",
-      "taxsupport.creditkarma.com"
-    ],
-    "response_efficiency": 100,
-    "requires_kyc": false,
-    "payout_wallet": {
-      "network": "USD / Platform Escrow",
-      "address": ""
-    },
-    "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513908+00:00"
+    "last_seen": "2026-12-16T20:54:58.405289+00:00"
   },
   {
     "id": "hackerone_bookingcom",
@@ -2090,7 +2045,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513932+00:00"
+    "last_seen": "2026-12-16T20:54:58.405350+00:00"
   },
   {
     "id": "hackerone_security",
@@ -2142,7 +2097,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513945+00:00"
+    "last_seen": "2026-12-16T20:54:58.405366+00:00"
   },
   {
     "id": "bugcrowd_bugcrowd",
@@ -2187,7 +2142,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514135+00:00"
+    "last_seen": "2026-12-16T20:54:58.405584+00:00"
   },
   {
     "id": "bugcrowd_etsy",
@@ -2220,7 +2175,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514161+00:00"
+    "last_seen": "2026-12-16T20:54:58.405599+00:00"
   },
   {
     "id": "bugcrowd_indeed",
@@ -2254,7 +2209,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514174+00:00"
+    "last_seen": "2026-12-16T20:54:58.405615+00:00"
   },
   {
     "id": "bugcrowd_seek",
@@ -2293,7 +2248,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.514187+00:00"
+    "last_seen": "2026-12-16T20:54:58.405629+00:00"
   },
   {
     "id": "hackerone_early_warning",
@@ -2347,7 +2302,7 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513958+00:00"
+    "last_seen": "2026-12-16T20:54:58.405381+00:00"
   },
   {
     "id": "hackerone_yuga_labs",
@@ -2381,7 +2336,55 @@
       "address": ""
     },
     "actionability_score": 100,
-    "last_seen": "2026-12-16T11:28:00.513896+00:00"
+    "last_seen": "2026-12-16T20:54:58.405305+00:00"
+  },
+  {
+    "id": "hackerone_corporatetools",
+    "platform": "HackerOne",
+    "name": "Corporate Tools",
+    "kind": "Web2 Bug Bounty",
+    "reward_pool_usd": 10000,
+    "currency": "USD",
+    "chain": "Web2 / API",
+    "status": "live",
+    "url": "https://hackerone.com/corporatetools",
+    "github_repo": null,
+    "wildcard_domains": [
+      "corporatetools.com",
+      "epik.com",
+      "onlineaccount.net"
+    ],
+    "in_scope_domains": [
+      "2fa-enroll.corporatetools.com",
+      "accounts.epik.com",
+      "accounts.northwestregisteredagent.com",
+      "accounts.registeredagentsinc.com",
+      "adm.epik.com",
+      "alpha.kc.epik.com",
+      "alpha2.kc.epik.com",
+      "api-authed.epik.com",
+      "api.agentprocessing.com",
+      "api.corporatetools.com",
+      "api.epik.com",
+      "ats.corporatetools.com",
+      "beta.kc.epik.com",
+      "builder-api.corporatetools.com",
+      "builder.corporatetools.com"
+    ],
+    "out_of_scope_domains": [
+      "at.corporatetools.com",
+      "at.two.one.corporatetools.com",
+      "bitmitigate.epik.com",
+      "tp-nl.epik.com"
+    ],
+    "response_efficiency": 99,
+    "requires_kyc": false,
+    "payout_wallet": {
+      "network": "USD / Platform Escrow",
+      "address": ""
+    },
+    "actionability_score": 100,
+    "last_seen": "2026-12-16T20:54:58.405336+00:00"
   },
   {
     "id": "bugcrowd_lululemon",
@@ -2426,7 +2429,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514200+00:00"
+    "last_seen": "2026-12-16T20:54:58.405645+00:00"
   },
   {
     "id": "bugcrowd_skyscanner",
@@ -2462,7 +2465,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514213+00:00"
+    "last_seen": "2026-12-16T20:54:58.405661+00:00"
   },
   {
     "id": "bugcrowd_vinted-uab-mbb",
@@ -2502,7 +2505,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514226+00:00"
+    "last_seen": "2026-12-16T20:54:58.405676+00:00"
   },
   {
     "id": "bugcrowd_linktree-mbb-og",
@@ -2549,7 +2552,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514254+00:00"
+    "last_seen": "2026-12-16T20:54:58.405707+00:00"
   },
   {
     "id": "bugcrowd_monash-mbb",
@@ -2589,7 +2592,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514270+00:00"
+    "last_seen": "2026-12-16T20:54:58.405723+00:00"
   },
   {
     "id": "bugcrowd_rapyd",
@@ -2634,7 +2637,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514295+00:00"
+    "last_seen": "2026-12-16T20:54:58.405755+00:00"
   },
   {
     "id": "yeswehack_infomaniak-bug-bounty-program",
@@ -2679,7 +2682,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514587+00:00"
+    "last_seen": "2026-12-16T20:54:58.406129+00:00"
   },
   {
     "id": "bugcrowd_asana",
@@ -2713,7 +2716,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514308+00:00"
+    "last_seen": "2026-12-16T20:54:58.405769+00:00"
   },
   {
     "id": "bugcrowd_backblaze",
@@ -2741,7 +2744,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514333+00:00"
+    "last_seen": "2026-12-16T20:54:58.405784+00:00"
   },
   {
     "id": "bugcrowd_bolt-og",
@@ -2775,7 +2778,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514351+00:00"
+    "last_seen": "2026-12-16T20:54:58.405800+00:00"
   },
   {
     "id": "bugcrowd_flourish",
@@ -2807,7 +2810,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514366+00:00"
+    "last_seen": "2026-12-16T20:54:58.405816+00:00"
   },
   {
     "id": "bugcrowd_intercom",
@@ -2841,7 +2844,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514380+00:00"
+    "last_seen": "2026-12-16T20:54:58.405830+00:00"
   },
   {
     "id": "bugcrowd_newrelic-mbb-og-public",
@@ -2880,7 +2883,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514394+00:00"
+    "last_seen": "2026-12-16T20:54:58.405885+00:00"
   },
   {
     "id": "bugcrowd_northwestern-mutual-mbb-og",
@@ -2927,7 +2930,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514409+00:00"
+    "last_seen": "2026-12-16T20:54:58.405904+00:00"
   },
   {
     "id": "bugcrowd_simplisafe",
@@ -2973,7 +2976,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514437+00:00"
+    "last_seen": "2026-12-16T20:54:58.405937+00:00"
   },
   {
     "id": "yeswehack_telenor-sweden-public-bug-bounty-program",
@@ -2993,8 +2996,8 @@
       "api.vimla.se",
       "foretagsportalen.telenor.se",
       "mittforetag.telenor.se",
-      "inpli.se",
       "telenorinpli.se",
+      "inpli.se",
       "telenor.se",
       "vimla.work"
     ],
@@ -3036,7 +3039,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514603+00:00"
+    "last_seen": "2026-12-16T20:54:58.406146+00:00"
   },
   {
     "id": "bugcrowd_opera",
@@ -3106,7 +3109,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514450+00:00"
+    "last_seen": "2026-12-16T20:54:58.405953+00:00"
   },
   {
     "id": "bugcrowd_originenergy-og1",
@@ -3163,7 +3166,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514465+00:00"
+    "last_seen": "2026-12-16T20:54:58.405971+00:00"
   },
   {
     "id": "bugcrowd_thetradedesk-mbb",
@@ -3213,7 +3216,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514492+00:00"
+    "last_seen": "2026-12-16T20:54:58.406003+00:00"
   },
   {
     "id": "bugcrowd_tripadvisor-bb-og",
@@ -3276,7 +3279,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514505+00:00"
+    "last_seen": "2026-12-16T20:54:58.406019+00:00"
   },
   {
     "id": "yeswehack_louis-vuitton-malletier-public-bug-bounty-program",
@@ -3306,7 +3309,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514617+00:00"
+    "last_seen": "2026-12-16T20:54:58.406163+00:00"
   },
   {
     "id": "bugcrowd_arlo",
@@ -3344,7 +3347,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514519+00:00"
+    "last_seen": "2026-12-16T20:54:58.406034+00:00"
   },
   {
     "id": "bugcrowd_bitgo-mbb-og-public",
@@ -3373,7 +3376,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514533+00:00"
+    "last_seen": "2026-12-16T20:54:58.406052+00:00"
   },
   {
     "id": "yeswehack_atg-public-bug-bounty-program",
@@ -3403,7 +3406,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514631+00:00"
+    "last_seen": "2026-12-16T20:54:58.406179+00:00"
   },
   {
     "id": "yeswehack_datadome-bug-bounty",
@@ -3435,7 +3438,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514643+00:00"
+    "last_seen": "2026-12-16T20:54:58.406194+00:00"
   },
   {
     "id": "yeswehack_expressvpn-bug-bounty-program",
@@ -3478,7 +3481,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514692+00:00"
+    "last_seen": "2026-12-16T20:54:58.406254+00:00"
   },
   {
     "id": "yeswehack_vfs-global-bug-bounty-program",
@@ -3536,7 +3539,7 @@
       "address": ""
     },
     "actionability_score": 85,
-    "last_seen": "2026-12-16T11:28:00.514724+00:00"
+    "last_seen": "2026-12-16T20:54:58.406290+00:00"
   },
   {
     "id": "bugcrowd_tesla",
@@ -3579,7 +3582,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.513988+00:00"
+    "last_seen": "2026-12-16T20:54:58.405416+00:00"
   },
   {
     "id": "yeswehack_doctolib-public-bug-bounty-program",
@@ -3614,7 +3617,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514547+00:00"
+    "last_seen": "2026-12-16T20:54:58.406083+00:00"
   },
   {
     "id": "bugcrowd_bitdefender",
@@ -3666,7 +3669,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514071+00:00"
+    "last_seen": "2026-12-16T20:54:58.405508+00:00"
   },
   {
     "id": "bugcrowd_canva",
@@ -3697,7 +3700,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514084+00:00"
+    "last_seen": "2026-12-16T20:54:58.405523+00:00"
   },
   {
     "id": "bugcrowd_etoro-mbb-og",
@@ -3724,7 +3727,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514098+00:00"
+    "last_seen": "2026-12-16T20:54:58.405538+00:00"
   },
   {
     "id": "yeswehack_ovh",
@@ -3753,7 +3756,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514562+00:00"
+    "last_seen": "2026-12-16T20:54:58.406099+00:00"
   },
   {
     "id": "hackerone_elastic",
@@ -3801,7 +3804,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.513604+00:00"
+    "last_seen": "2026-12-16T20:54:58.404950+00:00"
   },
   {
     "id": "hackerone_trip_com",
@@ -3843,7 +3846,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.513644+00:00"
+    "last_seen": "2026-12-16T20:54:58.405009+00:00"
   },
   {
     "id": "hackerone_floqast",
@@ -3875,43 +3878,7 @@
       "address": ""
     },
     "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.513920+00:00"
-  },
-  {
-    "id": "bugcrowd_cisconetworking",
-    "platform": "Bugcrowd",
-    "name": "Cisco Networking",
-    "kind": "Web2 Bug Bounty",
-    "reward_pool_usd": 10000,
-    "currency": "USD",
-    "chain": "Web2 / API",
-    "status": "live",
-    "url": "https://bugcrowd.com/engagements/cisconetworking",
-    "github_repo": null,
-    "wildcard_domains": [
-      "meraki.com",
-      "ikarem.io",
-      "network-auth.com"
-    ],
-    "in_scope_domains": [],
-    "out_of_scope_domains": [
-      "merakipartners.com",
-      "developers.meraki.com",
-      "smhelp.meraki.com",
-      "community.meraki.com",
-      "community-staging.meraki.com",
-      "cisco.com",
-      "meraki.cisco.com",
-      "documentation.meraki.com",
-      "workflows.meraki.com"
-    ],
-    "requires_kyc": false,
-    "payout_wallet": {
-      "network": "USD / Platform Escrow",
-      "address": ""
-    },
-    "actionability_score": 75,
-    "last_seen": "2026-12-16T11:28:00.514148+00:00"
+    "last_seen": "2026-12-16T20:54:58.405320+00:00"
   },
   {
     "id": "immunefi_ethena",
@@ -3932,7 +3899,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513263+00:00"
+    "last_seen": "2026-12-16T20:54:58.404587+00:00"
   },
   {
     "id": "cantina_35a5f0a1-2ffd-432c-8f3b-77d169add8c3",
@@ -3952,7 +3919,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513044+00:00",
+    "last_seen": "2026-12-16T20:54:58.404344+00:00",
     "deadline": ""
   },
   {
@@ -3973,7 +3940,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513070+00:00",
+    "last_seen": "2026-12-16T20:54:58.404375+00:00",
     "deadline": ""
   },
   {
@@ -3995,7 +3962,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513239+00:00"
+    "last_seen": "2026-12-16T20:54:58.404559+00:00"
   },
   {
     "id": "immunefi_raydium",
@@ -4016,7 +3983,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513185+00:00"
+    "last_seen": "2026-12-16T20:54:58.404497+00:00"
   },
   {
     "id": "immunefi_etherfi",
@@ -4037,7 +4004,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513289+00:00"
+    "last_seen": "2026-12-16T20:54:58.404615+00:00"
   },
   {
     "id": "immunefi_marinade",
@@ -4058,7 +4025,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.513213+00:00"
+    "last_seen": "2026-12-16T20:54:58.404529+00:00"
   },
   {
     "id": "yeswehack_yes-we-hack",
@@ -4085,7 +4052,45 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514737+00:00"
+    "last_seen": "2026-12-16T20:54:58.406322+00:00"
+  },
+  {
+    "id": "yeswehack_fdj-united-online-betting-gaming-bug-bounty-program",
+    "platform": "YesWeHack",
+    "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
+    "kind": "Web2 Bug Bounty",
+    "reward_pool_usd": 15000,
+    "currency": "EUR / USD",
+    "chain": "Web2 / API",
+    "status": "live",
+    "url": "https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program",
+    "github_repo": null,
+    "wildcard_domains": [],
+    "in_scope_domains": [
+      "fi.unibet.com",
+      "fi.mariacasino.com",
+      "int.32red.com",
+      "www.bingo.com",
+      "payment.bingo.com",
+      "www.ottokasino.com",
+      "en.ottokasino.com",
+      "payment.ottokasino.com",
+      "www.ottocasino.se",
+      "payment.ottocasino.se",
+      "www.kolikkopelit.com",
+      "en.kolikkopelit.com",
+      "payment.kolikkopelit.com",
+      "www.storspiller.com",
+      "payment.storspiller.com"
+    ],
+    "out_of_scope_domains": [],
+    "requires_kyc": false,
+    "payout_wallet": {
+      "network": "USD / Platform Escrow",
+      "address": ""
+    },
+    "actionability_score": 60,
+    "last_seen": "2026-12-16T20:54:58.406308+00:00"
   },
   {
     "id": "yeswehack_teamviewer-bounty-program",
@@ -4114,7 +4119,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514751+00:00"
+    "last_seen": "2026-12-16T20:54:58.406338+00:00"
   },
   {
     "id": "bugcrowd_fivetran-mbb-og",
@@ -4150,7 +4155,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514240+00:00"
+    "last_seen": "2026-12-16T20:54:58.405692+00:00"
   },
   {
     "id": "bugcrowd_openai-safety",
@@ -4176,7 +4181,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514282+00:00"
+    "last_seen": "2026-12-16T20:54:58.405740+00:00"
   },
   {
     "id": "bugcrowd_octopus-og",
@@ -4218,7 +4223,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514423+00:00"
+    "last_seen": "2026-12-16T20:54:58.405921+00:00"
   },
   {
     "id": "bugcrowd_plusgrade-mbb-public",
@@ -4242,7 +4247,35 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514479+00:00"
+    "last_seen": "2026-12-16T20:54:58.405988+00:00"
+  },
+  {
+    "id": "bugcrowd_financialforce",
+    "platform": "Bugcrowd",
+    "name": "Certinia (formerly FinancialForce)",
+    "kind": "Web2 Bug Bounty",
+    "reward_pool_usd": 4500,
+    "currency": "USD",
+    "chain": "Web2 / API",
+    "status": "live",
+    "url": "https://bugcrowd.com/engagements/financialforce",
+    "github_repo": null,
+    "wildcard_domains": [
+      "certinia.com"
+    ],
+    "in_scope_domains": [
+      "financialforce.com"
+    ],
+    "out_of_scope_domains": [
+      "gslink.financialforce.com"
+    ],
+    "requires_kyc": false,
+    "payout_wallet": {
+      "network": "USD / Platform Escrow",
+      "address": ""
+    },
+    "actionability_score": 60,
+    "last_seen": "2026-12-16T20:54:58.406067+00:00"
   },
   {
     "id": "yeswehack_grw-trading-fze-bug-bounty-program",
@@ -4267,7 +4300,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514656+00:00"
+    "last_seen": "2026-12-16T20:54:58.406211+00:00"
   },
   {
     "id": "yeswehack_vidaxl-services-open-bug-bounty-program",
@@ -4293,7 +4326,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514669+00:00"
+    "last_seen": "2026-12-16T20:54:58.406225+00:00"
   },
   {
     "id": "yeswehack_programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
@@ -4322,7 +4355,7 @@
       "address": ""
     },
     "actionability_score": 60,
-    "last_seen": "2026-12-16T11:28:00.514710+00:00"
+    "last_seen": "2026-12-16T20:54:58.406273+00:00"
   },
   {
     "id": "yeswehack_mon-espace-sante-mes",
@@ -4360,7 +4393,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514764+00:00"
+    "last_seen": "2026-12-16T20:54:58.406356+00:00"
   },
   {
     "id": "yeswehack_outscale",
@@ -4389,7 +4422,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514777+00:00"
+    "last_seen": "2026-12-16T20:54:58.406371+00:00"
   },
   {
     "id": "yeswehack_maya-public-bug-bounty-program",
@@ -4421,7 +4454,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514791+00:00"
+    "last_seen": "2026-12-16T20:54:58.406387+00:00"
   },
   {
     "id": "yeswehack_onedoc-sa-bug-bounty-program",
@@ -4448,7 +4481,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514804+00:00"
+    "last_seen": "2026-12-16T20:54:58.406403+00:00"
   },
   {
     "id": "yeswehack_paddle-com-public-bug-bounty-program",
@@ -4486,7 +4519,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514817+00:00"
+    "last_seen": "2026-12-16T20:54:58.406418+00:00"
   },
   {
     "id": "yeswehack_swiss-post",
@@ -4515,7 +4548,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514830+00:00"
+    "last_seen": "2026-12-16T20:54:58.406433+00:00"
   },
   {
     "id": "yeswehack_harman-international-public-bug-bounty",
@@ -4547,7 +4580,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514844+00:00"
+    "last_seen": "2026-12-16T20:54:58.406450+00:00"
   },
   {
     "id": "yeswehack_mediamarktsaturn-bug-bounty-program",
@@ -4583,7 +4616,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514858+00:00"
+    "last_seen": "2026-12-16T20:54:58.406466+00:00"
   },
   {
     "id": "yeswehack_boursobank-bug-bounty-program",
@@ -4612,7 +4645,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514870+00:00"
+    "last_seen": "2026-12-16T20:54:58.406482+00:00"
   },
   {
     "id": "yeswehack_dana-bug-bounty-program",
@@ -4648,7 +4681,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514896+00:00"
+    "last_seen": "2026-12-16T20:54:58.406512+00:00"
   },
   {
     "id": "yeswehack_vincisa-public-program",
@@ -4686,7 +4719,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514909+00:00"
+    "last_seen": "2026-12-16T20:54:58.406528+00:00"
   },
   {
     "id": "yeswehack_harman-international-web-applications",
@@ -4730,7 +4763,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514948+00:00"
+    "last_seen": "2026-12-16T20:54:58.406574+00:00"
   },
   {
     "id": "yeswehack_otto-de-bug-bounty",
@@ -4764,7 +4797,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514960+00:00"
+    "last_seen": "2026-12-16T20:54:58.406590+00:00"
   },
   {
     "id": "yeswehack_bookbeat",
@@ -4793,7 +4826,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514971+00:00"
+    "last_seen": "2026-12-16T20:54:58.406604+00:00"
   },
   {
     "id": "yeswehack_dossier-medical-partage-program",
@@ -4826,7 +4859,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514985+00:00"
+    "last_seen": "2026-12-16T20:54:58.406621+00:00"
   },
   {
     "id": "yeswehack_moneybox-bug-bounty",
@@ -4855,7 +4888,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.514998+00:00"
+    "last_seen": "2026-12-16T20:54:58.406637+00:00"
   },
   {
     "id": "yeswehack_swapcard",
@@ -4895,7 +4928,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.515009+00:00"
+    "last_seen": "2026-12-16T20:54:58.406651+00:00"
   },
   {
     "id": "yeswehack_zecible-public-bug-bounty-program",
@@ -4933,7 +4966,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.515023+00:00"
+    "last_seen": "2026-12-16T20:54:58.406668+00:00"
   },
   {
     "id": "yeswehack_ooredoo-qpsc-bug-bounty-program",
@@ -4961,7 +4994,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.515036+00:00"
+    "last_seen": "2026-12-16T20:54:58.406684+00:00"
   },
   {
     "id": "yeswehack_sante-publique-france-bugbounty-public-program",
@@ -4992,7 +5025,7 @@
       "address": ""
     },
     "actionability_score": 45,
-    "last_seen": "2026-12-16T11:28:00.515050+00:00"
+    "last_seen": "2026-12-16T20:54:58.406702+00:00"
   },
   {
     "id": "cantina_f9df94db-c7b1-434b-bb06-d1360abdd1be",
@@ -5012,7 +5045,7 @@
       "address": ""
     },
     "actionability_score": 40,
-    "last_seen": "2026-12-16T11:28:00.512905+00:00",
+    "last_seen": "2026-12-16T20:54:58.404157+00:00",
     "deadline": ""
   },
   {
@@ -5033,7 +5066,7 @@
       "address": ""
     },
     "actionability_score": 40,
-    "last_seen": "2026-12-16T11:28:00.512967+00:00",
+    "last_seen": "2026-12-16T20:54:58.404227+00:00",
     "deadline": ""
   },
   {
@@ -5054,7 +5087,7 @@
       "address": ""
     },
     "actionability_score": 40,
-    "last_seen": "2026-12-16T11:28:00.512999+00:00",
+    "last_seen": "2026-12-16T20:54:58.404276+00:00",
     "deadline": ""
   },
   {
@@ -5075,7 +5108,7 @@
       "address": ""
     },
     "actionability_score": 40,
-    "last_seen": "2026-12-16T11:28:00.513158+00:00",
+    "last_seen": "2026-12-16T20:54:58.404467+00:00",
     "deadline": ""
   },
   {
@@ -5101,7 +5134,7 @@
       "address": ""
     },
     "actionability_score": 20,
-    "last_seen": "2026-12-16T11:28:00.514883+00:00"
+    "last_seen": "2026-12-16T20:54:58.406497+00:00"
   },
   {
     "id": "yeswehack_toom-baumarkt-gmbh-bug-bounty-program",
@@ -5126,7 +5159,7 @@
       "address": ""
     },
     "actionability_score": 20,
-    "last_seen": "2026-12-16T11:28:00.514923+00:00"
+    "last_seen": "2026-12-16T20:54:58.406544+00:00"
   },
   {
     "id": "yeswehack_decathlon",
@@ -5151,7 +5184,7 @@
       "address": ""
     },
     "actionability_score": 20,
-    "last_seen": "2026-12-16T11:28:00.514935+00:00"
+    "last_seen": "2026-12-16T20:54:58.406559+00:00"
   },
   {
     "id": "cantina_55316f42-3c5e-4746-9bd0-0f18dcbc344b",
@@ -5171,7 +5204,7 @@
       "address": ""
     },
     "actionability_score": 15,
-    "last_seen": "2026-12-16T11:28:00.513016+00:00",
+    "last_seen": "2026-12-16T20:54:58.404303+00:00",
     "deadline": ""
   },
   {
@@ -5192,7 +5225,7 @@
       "address": ""
     },
     "actionability_score": 15,
-    "last_seen": "2026-12-16T11:28:00.513112+00:00",
+    "last_seen": "2026-12-16T20:54:58.404416+00:00",
     "deadline": ""
   },
   {
@@ -5213,7 +5246,7 @@
       "address": ""
     },
     "actionability_score": 15,
-    "last_seen": "2026-12-16T11:28:00.513086+00:00",
+    "last_seen": "2026-12-16T20:54:58.404392+00:00",
     "deadline": ""
   },
   {
@@ -5235,6 +5268,6 @@
       "address": ""
     },
     "actionability_score": 15,
-    "last_seen": "2026-12-16T11:28:00.513130+00:00"
+    "last_seen": "2026-12-16T20:54:58.404436+00:00"
   }
 ]

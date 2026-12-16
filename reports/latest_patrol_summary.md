@@ -1,24 +1,24 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-16 11:27 UTC
-- **Active Priority Targets:** 132 (`1` new, `2` retired)
-- **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (37)
+- **Run Time (UTC):** 2026-12-16 20:54 UTC
+- **Active Priority Targets:** 133 (`3` new, `2` retired)
+- **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Raydium AMM | Immunefi | $505,000 | No | https://github.com/raydium-io/raydium-cp-swap | 38 / 38 | `reports/raydium_amm_critical_report.md` |
-| Ether.fi | Immunefi | $500,000 | No | https://github.com/etherfi-protocol/smart-contracts | 1 / 12 | `reports/ether_fi_high_report.md` |
-| Marinade Finance | Immunefi | $250,000 | No | https://github.com/marinade-finance/liquid-staking-program | 4 / 4 | `reports/marinade_finance_critical_report.md` |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
+| Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
+| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 | — |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Trip.com | HackerOne | $10,000 | 2 | 0 | 0 / 0 | — |
-| Telenor Sweden Public Bug Bounty Program | YesWeHack | $6,000 | 4 | 4 | 0 / 0 | — |
-| Opera Public Bug Bounty | Bugcrowd | $5,000 | 8 | 8 | 0 / 0 | — |
+| Crowdstrike | HackerOne | $10,000 | 8 | 5 | 0 / 0 | — |
+| Grab | HackerOne | $10,000 | 8 | 3 | 0 / 0 | — |
+| Stripe | HackerOne | $10,000 | 23 | 8 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

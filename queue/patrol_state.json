@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "2026-12-11T19:22:25Z",
-      "last_scanned_utc": "2026-12-13T17:48:21.774160+00:00",
+      "pushed_at": "2026-12-14T19:22:57Z",
+      "last_scanned_utc": "2026-12-16T20:54:55.426995+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -86,8 +86,8 @@
     "hackerone_coinbase": {
       "name": "Coinbase",
       "github_repo": "https://github.com/coinbase/cb-mpc",
-      "pushed_at": "2026-12-04T18:44:53Z",
-      "last_scanned_utc": "2026-12-13T17:48:21.774160+00:00",
+      "pushed_at": "2026-12-16T12:38:44Z",
+      "last_scanned_utc": "2026-12-16T20:54:55.426995+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-16T11:27:57.727379+00:00",
+  "last_patrol_utc": "2026-12-16T20:54:55.426995+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -348,7 +348,7 @@
     "YesWeHack": {
       "source": "YesWeHack",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "detail": ""
     }
   },
@@ -469,6 +469,30 @@
       "name": "Opera Public Bug Bounty",
       "last_probed_utc": "2026-12-16T11:27:57.727379+00:00",
       "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_crowdstrike": {
+      "name": "Crowdstrike",
+      "last_probed_utc": "2026-12-16T20:54:55.426995+00:00",
+      "subdomains": 8,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_grab": {
+      "name": "Grab",
+      "last_probed_utc": "2026-12-16T20:54:55.426995+00:00",
+      "subdomains": 8,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_stripe": {
+      "name": "Stripe",
+      "last_probed_utc": "2026-12-16T20:54:55.426995+00:00",
+      "subdomains": 23,
       "live_hosts": 8,
       "findings": 0,
       "report_path": ""

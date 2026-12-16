@@ -248,9 +248,72 @@
         "rel_path": "lightway-server/src/auth.rs"
       },
       "report_path": "reports/expressvpn_-_bug_bounty_program_critical_report.md"
+    },
+    "immunefi_raydium": {
+      "name": "Raydium AMM",
+      "github_repo": "https://github.com/raydium-io/raydium-cp-swap",
+      "pushed_at": "2026-12-09T07:26:30Z",
+      "last_scanned_utc": "2026-12-16T11:27:57.727379+00:00",
+      "findings_total": 38,
+      "critical_high": 38,
+      "top_finding": {
+        "pattern_id": "SOLA-01",
+        "cwe": "CWE-287",
+        "title": "Missing Signer Check / Authority Validation",
+        "severity": "CRITICAL",
+        "file": "account_load.rs",
+        "line": 14,
+        "description": "AccountInfo is used without checking is_signer, allowing unauthorized caller manipulation.",
+        "remediation": "Use Anchor Signer<'info> or explicitly verify account.is_signer.",
+        "snippet": "o, T: ZeroCopy + Owner> {\n    acc_info: AccountInfo<'info>,\n    phantom: PhantomData<&'info T>,\n}",
+        "rel_path": "programs/cp-swap/src/utils/account_load.rs"
+      },
+      "report_path": "reports/raydium_amm_critical_report.md"
+    },
+    "immunefi_etherfi": {
+      "name": "Ether.fi",
+      "github_repo": "https://github.com/etherfi-protocol/smart-contracts",
+      "pushed_at": "2026-12-16T11:17:55Z",
+      "last_scanned_utc": "2026-12-16T11:27:57.727379+00:00",
+      "findings_total": 12,
+      "critical_high": 1,
+      "top_finding": {
+        "pattern_id": "SOL-01",
+        "cwe": "CWE-841 / SWC-107",
+        "title": "State Update After External Call (Reentrancy Potential)",
+        "severity": "HIGH",
+        "file": "LoyaltyPointsMarketSafe.sol",
+        "line": 34,
+        "description": "External call is made before internal state updates, opening a reentrancy attack vector.",
+        "remediation": "Enforce Checks-Effects-Interactions order and ReentrancyGuard.",
+        "snippet": "le _to) external onlyOwner {\n        _to.transfer(address(this).balance);\n    }\n\n    function setWeiPerPoint(uint256 _weiPerPoint) external onlyOwner {\n        weiPerPoint = _weiPerPoint;\n    }\n\n    function setBo",
+        "rel_path": "src/archive/LoyaltyPointsMarketSafe.sol"
+      },
+      "report_path": "reports/ether_fi_high_report.md"
+    },
+    "immunefi_marinade": {
+      "name": "Marinade Finance",
+      "github_repo": "https://github.com/marinade-finance/liquid-staking-program",
+      "pushed_at": "2026-12-10T15:40:05Z",
+      "last_scanned_utc": "2026-12-16T11:27:57.727379+00:00",
+      "findings_total": 4,
+      "critical_high": 4,
+      "top_finding": {
+        "pattern_id": "SOLA-01",
+        "cwe": "CWE-287",
+        "title": "Missing Signer Check / Authority Validation",
+        "severity": "CRITICAL",
+        "file": "checks.rs",
+        "line": 8,
+        "description": "AccountInfo is used without checking is_signer, allowing unauthorized caller manipulation.",
+        "remediation": "Use Anchor Signer<'info> or explicitly verify account.is_signer.",
+        "snippet": "pub fn check_owner_program<'info, A: ToAccountInfo<'info>>(\n    account: &A,\n    owner: &Pubkey,",
+        "rel_path": "programs/marinade-finance/src/checks.rs"
+      },
+      "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-15T19:04:48.258420+00:00",
+  "last_patrol_utc": "2026-12-16T11:27:57.727379+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -383,6 +446,30 @@
       "last_probed_utc": "2026-12-15T19:04:48.258420+00:00",
       "subdomains": 0,
       "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_trip_com": {
+      "name": "Trip.com",
+      "last_probed_utc": "2026-12-16T11:27:57.727379+00:00",
+      "subdomains": 2,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_telenor-sweden-public-bug-bounty-program": {
+      "name": "Telenor Sweden Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-16T11:27:57.727379+00:00",
+      "subdomains": 4,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_opera": {
+      "name": "Opera Public Bug Bounty",
+      "last_probed_utc": "2026-12-16T11:27:57.727379+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
       "findings": 0,
       "report_path": ""
     }

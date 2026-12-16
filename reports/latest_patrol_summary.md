@@ -1,24 +1,24 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-15 19:04 UTC
-- **Active Priority Targets:** 132 (`1` new, `1` retired)
+- **Run Time (UTC):** 2026-12-16 11:27 UTC
+- **Active Priority Targets:** 132 (`1` new, `2` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (37)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Spotify | HackerOne | $10,000 | No | https://github.com/backstage/backstage | 5 / 7 | `reports/spotify_critical_report.md` |
-| Infomaniak Bug Bounty program | YesWeHack | $7,000 | No | https://github.com/Infomaniak/desktop-kDrive | 1 / 1 | `reports/infomaniak_bug_bounty_program_high_report.md` |
-| ExpressVPN - Bug Bounty Program | YesWeHack | $2,500 | No | https://github.com/expressvpn/lightway | 1 / 1 | `reports/expressvpn_-_bug_bounty_program_critical_report.md` |
+| Raydium AMM | Immunefi | $505,000 | No | https://github.com/raydium-io/raydium-cp-swap | 38 / 38 | `reports/raydium_amm_critical_report.md` |
+| Ether.fi | Immunefi | $500,000 | No | https://github.com/etherfi-protocol/smart-contracts | 1 / 12 | `reports/ether_fi_high_report.md` |
+| Marinade Finance | Immunefi | $250,000 | No | https://github.com/marinade-finance/liquid-staking-program | 4 / 4 | `reports/marinade_finance_critical_report.md` |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Superbet | HackerOne | $10,000 | 8 | 8 | 0 / 0 | — |
-| SEEK | Bugcrowd | $10,000 | 5 | 5 | 0 / 0 | — |
-| Elastic | HackerOne | $10,000 | 0 | 0 | 0 / 0 | — |
+| Trip.com | HackerOne | $10,000 | 2 | 0 | 0 / 0 | — |
+| Telenor Sweden Public Bug Bounty Program | YesWeHack | $6,000 | 4 | 4 | 0 / 0 | — |
+| Opera Public Bug Bounty | Bugcrowd | $5,000 | 8 | 8 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-16T20:54:55.426995+00:00",
+  "last_patrol_utc": "2026-12-17T05:18:27.081001+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -493,6 +493,30 @@
       "name": "Stripe",
       "last_probed_utc": "2026-12-16T20:54:55.426995+00:00",
       "subdomains": 23,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_chime": {
+      "name": "Chime Managed Bug Bounty Engagement",
+      "last_probed_utc": "2026-12-17T05:18:27.081001+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_netflix": {
+      "name": "Netflix",
+      "last_probed_utc": "2026-12-17T05:18:27.081001+00:00",
+      "subdomains": 8,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_reddit": {
+      "name": "Reddit",
+      "last_probed_utc": "2026-12-17T05:18:27.081001+00:00",
+      "subdomains": 8,
       "live_hosts": 8,
       "findings": 0,
       "report_path": ""

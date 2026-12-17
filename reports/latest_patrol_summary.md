@@ -1,24 +1,24 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-16 20:54 UTC
-- **Active Priority Targets:** 133 (`3` new, `2` retired)
+- **Run Time (UTC):** 2026-12-17 05:18 UTC
+- **Active Priority Targets:** 133 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 (cached) | — |
 | Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
-| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 | — |
+| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Crowdstrike | HackerOne | $10,000 | 8 | 5 | 0 / 0 | — |
-| Grab | HackerOne | $10,000 | 8 | 3 | 0 / 0 | — |
-| Stripe | HackerOne | $10,000 | 23 | 8 | 0 / 0 | — |
+| Chime Managed Bug Bounty Engagement | Bugcrowd | $20,000 | 8 | 8 | 0 / 0 | — |
+| Netflix | HackerOne | $10,000 | 8 | 3 | 0 / 0 | — |
+| Reddit | HackerOne | $10,000 | 8 | 8 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

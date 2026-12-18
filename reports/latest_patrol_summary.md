@@ -1,24 +1,24 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-18 04:44 UTC
-- **Active Priority Targets:** 133 (`0` new, `1` retired)
+- **Run Time (UTC):** 2026-12-18 17:32 UTC
+- **Active Priority Targets:** 133 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 (cached) | — |
 | Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
-| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 | — |
+| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| MoonPay | HackerOne | $10,000 | 8 | 7 | 0 / 0 | — |
-| SpaceXSI | HackerOne | $10,000 | 8 | 2 | 0 / 0 | — |
-| Tinder | HackerOne | $10,000 | 1 | 0 | 0 / 0 | — |
+| VFS Global Bug Bounty Program | YesWeHack | $1,500 | 8 | 8 | 0 / 0 | — |
+| Nord Security Managed Bug Bounty Engagement | Bugcrowd | $50,000 | 8 | 8 | 0 / 0 | — |
+| Canva | Bugcrowd | $15,000 | 3 | 2 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

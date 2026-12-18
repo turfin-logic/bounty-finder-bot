@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-18T04:44:27.047660+00:00",
+  "last_patrol_utc": "2026-12-18T17:32:58.631725+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -566,6 +566,30 @@
       "last_probed_utc": "2026-12-18T04:44:27.047660+00:00",
       "subdomains": 1,
       "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_vfs-global-bug-bounty-program": {
+      "name": "VFS Global Bug Bounty Program",
+      "last_probed_utc": "2026-12-18T17:32:58.631725+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_nord-security-mbb": {
+      "name": "Nord Security Managed Bug Bounty Engagement",
+      "last_probed_utc": "2026-12-18T17:32:58.631725+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_canva": {
+      "name": "Canva",
+      "last_probed_utc": "2026-12-18T17:32:58.631725+00:00",
+      "subdomains": 3,
+      "live_hosts": 2,
       "findings": 0,
       "report_path": ""
     }

@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-19T16:47:35.823509+00:00",
+  "last_patrol_utc": "2026-12-19T18:41:26.416151+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -638,6 +638,30 @@
       "last_probed_utc": "2026-12-19T16:47:35.823509+00:00",
       "subdomains": 8,
       "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_t-mobile": {
+      "name": "T-Mobile",
+      "last_probed_utc": "2026-12-19T18:41:26.416151+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_indrive": {
+      "name": "inDrive",
+      "last_probed_utc": "2026-12-19T18:41:26.416151+00:00",
+      "subdomains": 8,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_8x8-bounty": {
+      "name": "8x8",
+      "last_probed_utc": "2026-12-19T18:41:26.416151+00:00",
+      "subdomains": 8,
+      "live_hosts": 6,
       "findings": 0,
       "report_path": ""
     }

@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-19 16:47 UTC
+- **Run Time (UTC):** 2026-12-19 18:41 UTC
 - **Active Priority Targets:** 133 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Hilton | HackerOne | $10,000 | 8 | 0 | 0 / 0 | — |
-| Rapyd | Bugcrowd | $7,500 | 5 | 5 | 0 / 0 | — |
-| Origin Energy | Bugcrowd | $5,000 | 8 | 7 | 0 / 0 | — |
+| T-Mobile | Bugcrowd | $133,700 | 8 | 8 | 0 / 0 | — |
+| inDrive | HackerOne | $10,000 | 8 | 6 | 0 / 0 | — |
+| 8x8 | HackerOne | $10,000 | 8 | 6 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-19T04:36:46.003959+00:00",
+  "last_patrol_utc": "2026-12-19T16:47:35.823509+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -614,6 +614,30 @@
       "last_probed_utc": "2026-12-19T04:36:46.003959+00:00",
       "subdomains": 8,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_hilton": {
+      "name": "Hilton",
+      "last_probed_utc": "2026-12-19T16:47:35.823509+00:00",
+      "subdomains": 8,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_rapyd": {
+      "name": "Rapyd",
+      "last_probed_utc": "2026-12-19T16:47:35.823509+00:00",
+      "subdomains": 5,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_originenergy-og1": {
+      "name": "Origin Energy",
+      "last_probed_utc": "2026-12-19T16:47:35.823509+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
       "findings": 0,
       "report_path": ""
     }

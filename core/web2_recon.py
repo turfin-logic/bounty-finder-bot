@@ -95,7 +95,8 @@ def probe_http_host(host, timeout=6):
     url = f"https://{host}/"
     if not validate_public_url(url):
         return None
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    probe_origin = "https://bounty-cors-check.invalid"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Origin": probe_origin})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             status = getattr(resp, "status", 200)
@@ -114,8 +115,12 @@ def probe_http_host(host, timeout=6):
     powered = headers.get("x-powered-by", "")[:40]
 
     notes = []
-    if headers.get("access-control-allow-origin") == "*" and headers.get("access-control-allow-credentials", "").lower() == "true":
-        notes.append("CORS_WILDCARD_WITH_CREDENTIALS")
+    acao = headers.get("access-control-allow-origin", "").strip().lower()
+    acac = headers.get("access-control-allow-credentials", "").strip().lower()
+    is_waf_block = status in (403, 429, 503) or any(w in server.lower() for w in ("datadome", "cloudflare", "akamai", "imperva"))
+    # Only flag REAL exploitable CORS: HTTP 200 reflecting arbitrary Origin with Credentials: true (not 403 WAF or literal *)
+    if status == 200 and not is_waf_block and acao == probe_origin and acac == "true":
+        notes.append("CORS_ORIGIN_REFLECTION_WITH_CREDENTIALS")
     if status in (200, 401, 403) and "strict-transport-security" not in headers:
         notes.append("MISSING_HSTS")
     if status == 200 and any(kw in title.lower() for kw in ("swagger", "graphql", "admin", "dashboard", "metrics", "kibana", "grafana")):
@@ -176,17 +181,17 @@ def run_web2_surface_scan(target, max_subdomains=10):
                     "remediation": "Verify DNS CNAME target is claimed or remove dangling DNS record.",
                     "snippet": f"Host: {host} | Status: {probe.get('status')} | CNAME: {cname_val} | Notes: {probe.get('notes')}",
                 })
-            elif "CORS_WILDCARD_WITH_CREDENTIALS" in probe.get("notes", []):
+            elif "CORS_ORIGIN_REFLECTION_WITH_CREDENTIALS" in probe.get("notes", []):
                 findings.append({
                     "pattern_id": "WEB2-CORS-01",
                     "cwe": "CWE-942",
                     "severity": "HIGH",
-                    "title": f"Permissive CORS + Credentials Header on {host}",
+                    "title": f"Arbitrary Origin CORS Reflection + Credentials on {host}",
                     "file": host,
                     "rel_path": probe["url"],
                     "line": 1,
-                    "description": f"`{probe['url']}` returned Access-Control-Allow-Origin: * alongside Access-Control-Allow-Credentials: true.",
-                    "remediation": "Restrict Access-Control-Allow-Origin to an explicit allowlist.",
+                    "description": f"`{probe['url']}` reflected arbitrary Origin (`https://bounty-cors-check.invalid`) alongside Access-Control-Allow-Credentials: true on HTTP 200.",
+                    "remediation": "Restrict Access-Control-Allow-Origin to an explicit trusted allowlist instead of reflecting arbitrary origins.",
                     "snippet": f"URL: {probe['url']} | Status: {probe.get('status')} | Server: {probe.get('server')}",
                 })
             elif "INTERESTING_SURFACE_TITLE" in probe.get("notes", []):

@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-19T18:41:26.416151+00:00",
+  "last_patrol_utc": "2026-12-20T04:25:17.260085+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -662,6 +662,30 @@
       "last_probed_utc": "2026-12-19T18:41:26.416151+00:00",
       "subdomains": 8,
       "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_vimeo": {
+      "name": "Vimeo",
+      "last_probed_utc": "2026-12-20T04:25:17.260085+00:00",
+      "subdomains": 8,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_fanduel": {
+      "name": "FanDuel",
+      "last_probed_utc": "2026-12-20T04:25:17.260085+00:00",
+      "subdomains": 8,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_yuga_labs": {
+      "name": "Yuga Labs",
+      "last_probed_utc": "2026-12-20T04:25:17.260085+00:00",
+      "subdomains": 5,
+      "live_hosts": 5,
       "findings": 0,
       "report_path": ""
     }

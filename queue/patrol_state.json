@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-20T04:25:17.260085+00:00",
+  "last_patrol_utc": "2026-12-20T17:03:46.103762+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -686,6 +686,30 @@
       "last_probed_utc": "2026-12-20T04:25:17.260085+00:00",
       "subdomains": 5,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_klarna": {
+      "name": "Klarna",
+      "last_probed_utc": "2026-12-20T17:03:46.103762+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_infomaniak-bug-bounty-program": {
+      "name": "Infomaniak Bug Bounty program",
+      "last_probed_utc": "2026-12-20T17:03:46.103762+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_expressvpn-bug-bounty-program": {
+      "name": "ExpressVPN - Bug Bounty Program",
+      "last_probed_utc": "2026-12-20T17:03:46.103762+00:00",
+      "subdomains": 8,
+      "live_hosts": 3,
       "findings": 0,
       "report_path": ""
     }

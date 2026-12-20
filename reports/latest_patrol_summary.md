@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-20 04:25 UTC
-- **Active Priority Targets:** 133 (`1` new, `1` retired)
+- **Run Time (UTC):** 2026-12-20 17:03 UTC
+- **Active Priority Targets:** 133 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Vimeo | HackerOne | $10,000 | 8 | 4 | 0 / 0 | — |
-| FanDuel | HackerOne | $10,000 | 8 | 4 | 0 / 0 | — |
-| Yuga Labs | HackerOne | $10,000 | 5 | 5 | 0 / 0 | — |
+| Klarna | HackerOne | $10,000 | 0 | 0 | 0 / 0 | — |
+| Infomaniak Bug Bounty program | YesWeHack | $7,000 | 8 | 8 | 0 / 0 | — |
+| ExpressVPN - Bug Bounty Program | YesWeHack | $2,500 | 8 | 3 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

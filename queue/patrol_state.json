@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-20T17:03:46.103762+00:00",
+  "last_patrol_utc": "2026-12-21T04:51:30.732381+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -710,6 +710,30 @@
       "last_probed_utc": "2026-12-20T17:03:46.103762+00:00",
       "subdomains": 8,
       "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_cloudflare": {
+      "name": "Cloudflare Public Bug Bounty",
+      "last_probed_utc": "2026-12-21T04:51:30.732381+00:00",
+      "subdomains": 4,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_bookingcom": {
+      "name": "Booking.com",
+      "last_probed_utc": "2026-12-21T04:51:30.732381+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_security": {
+      "name": "HackerOne",
+      "last_probed_utc": "2026-12-21T04:51:30.732381+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
       "findings": 0,
       "report_path": ""
     }

@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "2026-12-21T19:22:29Z",
-      "last_scanned_utc": "2026-12-21T20:56:19.101222+00:00",
+      "pushed_at": "2026-12-22T06:52:08Z",
+      "last_scanned_utc": "2026-12-22T18:58:59.182614+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-22T06:06:53.953682+00:00",
+  "last_patrol_utc": "2026-12-22T18:58:59.182614+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -348,7 +348,7 @@
     "YesWeHack": {
       "source": "YesWeHack",
       "status": "ok",
-      "count": 38,
+      "count": 36,
       "detail": ""
     }
   },
@@ -782,6 +782,30 @@
       "last_probed_utc": "2026-12-22T06:06:53.953682+00:00",
       "subdomains": 5,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_floqast": {
+      "name": "FloQast",
+      "last_probed_utc": "2026-12-22T18:58:59.182614+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_semrush": {
+      "name": "Semrush",
+      "last_probed_utc": "2026-12-22T18:58:59.182614+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_fivetran-mbb-og": {
+      "name": "Fivetran",
+      "last_probed_utc": "2026-12-22T18:58:59.182614+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
       "findings": 0,
       "report_path": ""
     }

@@ -1,14 +1,14 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-21 20:56 UTC
-- **Active Priority Targets:** 133 (`1` new, `2` retired)
+- **Run Time (UTC):** 2026-12-22 06:06 UTC
+- **Active Priority Targets:** 133 (`1` new, `1` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (38)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 (cached) | — |
 | Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
 | Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Scopely | HackerOne | $10,000 | 3 | 0 | 0 / 0 | — |
-| Indeed | Bugcrowd | $10,000 | 7 | 7 | 0 / 0 | — |
-| Early Warning | HackerOne | $10,000 | 8 | 2 | 0 / 0 | — |
+| Deriv.com | HackerOne | $10,000 | 8 | 8 | 0 / 0 | — |
+| Corporate Tools | HackerOne | $10,000 | 8 | 8 | 0 / 0 | — |
+| WordPress | HackerOne | $10,000 | 5 | 5 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

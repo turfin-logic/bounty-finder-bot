@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "2026-12-22T19:22:31Z",
-      "last_scanned_utc": "2026-12-23T05:29:22.451142+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -76,8 +76,8 @@
     "hackerone_toolsforhumanity": {
       "name": "Tools for Humanity",
       "github_repo": "https://github.com/worldcoin/orb-core",
-      "pushed_at": "2026-12-01T17:03:37Z",
-      "last_scanned_utc": "2026-12-13T17:48:21.774160+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -86,8 +86,8 @@
     "hackerone_coinbase": {
       "name": "Coinbase",
       "github_repo": "https://github.com/coinbase/cb-mpc",
-      "pushed_at": "2026-12-17T17:54:21Z",
-      "last_scanned_utc": "2026-12-18T04:44:27.047660+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-23T05:29:22.451142+00:00",
+  "last_patrol_utc": "2026-12-23T06:42:50.568964+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -830,6 +830,30 @@
       "last_probed_utc": "2026-12-23T05:29:22.451142+00:00",
       "subdomains": 5,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_bitdefender": {
+      "name": "Bitdefender",
+      "last_probed_utc": "2026-12-23T06:42:50.568964+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_exodus": {
+      "name": "Exodus",
+      "last_probed_utc": "2026-12-23T06:42:50.568964+00:00",
+      "subdomains": 7,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_okg": {
+      "name": "OKG",
+      "last_probed_utc": "2026-12-23T06:42:50.568964+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
       "findings": 0,
       "report_path": ""
     }

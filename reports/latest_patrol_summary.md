@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-23 05:29 UTC
-- **Active Priority Targets:** 131 (`1` new, `2` retired)
+- **Run Time (UTC):** 2026-12-23 06:42 UTC
+- **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
@@ -9,16 +9,16 @@
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
 | Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
-| Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
-| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
+| Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 | — |
+| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 | — |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| TikTok | HackerOne | $10,000 | 8 | 4 | 0 / 0 | — |
-| vidaXL Services - Open Bug Bounty Program | YesWeHack | $3,000 | 0 | 0 | 0 / 0 | — |
-| OpenAI | Bugcrowd | $30,000 | 5 | 5 | 0 / 0 | — |
+| Bitdefender | Bugcrowd | $15,000 | 1 | 1 | 0 / 0 | — |
+| Exodus | HackerOne | $10,000 | 7 | 6 | 0 / 0 | — |
+| OKG | HackerOne | $10,000 | 0 | 0 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

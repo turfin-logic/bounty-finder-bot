@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "",
-      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
+      "pushed_at": "2026-12-23T10:25:56Z",
+      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -76,8 +76,8 @@
     "hackerone_toolsforhumanity": {
       "name": "Tools for Humanity",
       "github_repo": "https://github.com/worldcoin/orb-core",
-      "pushed_at": "",
-      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
+      "pushed_at": "2026-12-01T17:03:37Z",
+      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -86,8 +86,8 @@
     "hackerone_coinbase": {
       "name": "Coinbase",
       "github_repo": "https://github.com/coinbase/cb-mpc",
-      "pushed_at": "",
-      "last_scanned_utc": "2026-12-23T06:42:50.568964+00:00",
+      "pushed_at": "2026-12-17T17:54:21Z",
+      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-23T06:42:50.568964+00:00",
+  "last_patrol_utc": "2026-12-23T18:51:12.748763+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -854,6 +854,30 @@
       "last_probed_utc": "2026-12-23T06:42:50.568964+00:00",
       "subdomains": 0,
       "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_vercel": {
+      "name": "Vercel",
+      "last_probed_utc": "2026-12-23T18:51:12.748763+00:00",
+      "subdomains": 3,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_bugcrowd": {
+      "name": "Bugcrowd",
+      "last_probed_utc": "2026-12-23T18:51:12.748763+00:00",
+      "subdomains": 6,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_linktree-mbb-og": {
+      "name": "Linktree",
+      "last_probed_utc": "2026-12-23T18:51:12.748763+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
       "findings": 0,
       "report_path": ""
     }

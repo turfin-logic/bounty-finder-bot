@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-23 06:42 UTC
-- **Active Priority Targets:** 131 (`0` new, `0` retired)
+- **Run Time (UTC):** 2026-12-23 18:51 UTC
+- **Active Priority Targets:** 131 (`0` new, `1` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Bitdefender | Bugcrowd | $15,000 | 1 | 1 | 0 / 0 | — |
-| Exodus | HackerOne | $10,000 | 7 | 6 | 0 / 0 | — |
-| OKG | HackerOne | $10,000 | 0 | 0 | 0 / 0 | — |
+| Vercel | HackerOne | $10,000 | 3 | 3 | 0 / 0 | — |
+| Bugcrowd | Bugcrowd | $10,000 | 6 | 6 | 0 / 0 | — |
+| Linktree | Bugcrowd | $7,500 | 8 | 8 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 
@@ -35,5 +35,5 @@
 11. **Exodus** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/ExodusOSS/bytes`
 12. **OKG** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/okx/go-wallet-sdk`
 13. **Vercel** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/better-auth/better-auth`
-14. **Slack** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/slackhq/nebula`
-15. **Arc** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/circlefin/arc-node`
+14. **Arc** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/circlefin/arc-node`
+15. **Spotify** (HackerOne, Web2 Bug Bounty) — $10,000 USD | Score: 100/100 | Scope: `https://github.com/backstage/backstage`

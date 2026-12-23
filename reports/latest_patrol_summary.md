@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-22 18:58 UTC
-- **Active Priority Targets:** 131 (`0` new, `2` retired)
+- **Run Time (UTC):** 2026-12-23 05:29 UTC
+- **Active Priority Targets:** 131 (`1` new, `2` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| FloQast | HackerOne | $10,000 | 1 | 1 | 0 / 0 | — |
-| Semrush | HackerOne | $10,000 | 1 | 1 | 0 / 0 | — |
-| Fivetran | Bugcrowd | $7,500 | 1 | 1 | 0 / 0 | — |
+| TikTok | HackerOne | $10,000 | 8 | 4 | 0 / 0 | — |
+| vidaXL Services - Open Bug Bounty Program | YesWeHack | $3,000 | 0 | 0 | 0 / 0 | — |
+| OpenAI | Bugcrowd | $30,000 | 5 | 5 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

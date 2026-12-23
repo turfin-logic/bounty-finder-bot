@@ -408,6 +408,33 @@ class TestBountySecurityHardening(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
+    def test_report_generator_uses_web2_template_without_solidity(self):
+        tmp = Path(tempfile.mkdtemp())
+        try:
+            old_dir = rg_mod.REPORTS_DIR
+            rg_mod.REPORTS_DIR = tmp
+            gen = rg_mod.ReportGenerator()
+            out_path = gen.generate(
+                target={"name": "Tripadvisor", "kind": "Web2 Bug Bounty", "platform": "Bugcrowd", "url": "https://bugcrowd.com/engagements/tripadvisor-bb-og"},
+                finding_details={
+                    "domain": "web2",
+                    "target_endpoint": "https://api.tripadvisor.com/",
+                    "title": "WEB2-CORS-01 - Arbitrary Origin CORS Reflection",
+                    "severity": "HIGH",
+                    "contract": "api.tripadvisor.com",
+                    "snippet": "URL: https://api.tripadvisor.com/ | Status: 200",
+                },
+            )
+            body = out_path.read_text(encoding="utf-8")
+            self.assertIn("**Affected Endpoint / Host:** `api.tripadvisor.com`", body)
+            self.assertIn("```bash", body)
+            self.assertNotIn("```solidity", body)
+            self.assertNotIn("unexpected reverts or state desynchronization", body)
+            self.assertEqual(body.count(UNTRUSTED_CLOSE), 1)
+        finally:
+            rg_mod.REPORTS_DIR = old_dir
+            shutil.rmtree(tmp, ignore_errors=True)
+
 
 if __name__ == "__main__":
     unittest.main()

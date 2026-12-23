@@ -429,6 +429,8 @@ def run_patrol(max_scans=3, max_web2_scans=3, min_score=35, include_kyc=False, f
         if w2_crit_high:
             top = w2_crit_high[0]
             rep_path = reporter.generate(target, {
+                "domain": "web2",
+                "target_endpoint": top.get("rel_path") or target.get("url"),
                 "title": f"{top.get('pattern_id', 'WEB2')} - {top.get('title', 'Attack Surface Candidate')}",
                 "severity": top.get("severity", "HIGH"),
                 "contract": top.get("file", "host"),
@@ -440,6 +442,17 @@ def run_patrol(max_scans=3, max_web2_scans=3, min_score=35, include_kyc=False, f
             })
             rep_rel = str(rep_path.relative_to(PATROL_SUMMARY_FILE.parent.parent)).replace("\\", "/")
             generated_reports.append((target, top, len(w2_crit_high), rep_rel))
+        else:
+            prev_web2 = web2_history.get(target["id"]) or {}
+            prev_rep = prev_web2.get("report_path")
+            slug = safe_slug(target.get("name", "target"))
+            for stale_path in {
+                *( [PATROL_SUMMARY_FILE.parent.parent / prev_rep] if prev_rep else [] ),
+                *PATROL_SUMMARY_FILE.parent.glob(f"{slug}_*_report.md"),
+            }:
+                if stale_path.exists() and stale_path.is_file():
+                    stale_path.unlink()
+                    logger.info(f"Removed stale Web2 report after clean re-probe: {stale_path.name}")
 
         web2_history[target["id"]] = {
             "name": target.get("name"),

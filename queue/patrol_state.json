@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-23T18:51:12.748763+00:00",
+  "last_patrol_utc": "2026-12-24T05:33:37.672039+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -878,6 +878,30 @@
       "last_probed_utc": "2026-12-23T18:51:12.748763+00:00",
       "subdomains": 8,
       "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_asana": {
+      "name": "Asana",
+      "last_probed_utc": "2026-12-24T05:33:37.672039+00:00",
+      "subdomains": 5,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_newrelic-mbb-og-public": {
+      "name": "New Relic Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-24T05:33:37.672039+00:00",
+      "subdomains": 2,
+      "live_hosts": 2,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_northwestern-mutual-mbb-og": {
+      "name": "Northwestern Mutual - Public Bug Bounty",
+      "last_probed_utc": "2026-12-24T05:33:37.672039+00:00",
+      "subdomains": 3,
+      "live_hosts": 2,
       "findings": 0,
       "report_path": ""
     }

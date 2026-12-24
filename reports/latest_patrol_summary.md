@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-24 05:33 UTC
+- **Run Time (UTC):** 2026-12-24 18:30 UTC
 - **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Asana | Bugcrowd | $6,500 | 5 | 5 | 0 / 0 | — |
-| New Relic Public Bug Bounty Program | Bugcrowd | $6,000 | 2 | 2 | 0 / 0 | — |
-| Northwestern Mutual - Public Bug Bounty | Bugcrowd | $6,000 | 3 | 2 | 0 / 0 | — |
+| SimpliSafe Managed Bug Bounty Engagement | Bugcrowd | $6,000 | 2 | 2 | 0 / 0 | — |
+| The Trade Desk | Bugcrowd | $5,000 | 8 | 8 | 0 / 1 | — |
+| Arlo Cash Rewards | Bugcrowd | $4,500 | 7 | 6 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

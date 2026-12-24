@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-24T05:33:37.672039+00:00",
+  "last_patrol_utc": "2026-12-24T18:30:55.565131+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -902,6 +902,30 @@
       "last_probed_utc": "2026-12-24T05:33:37.672039+00:00",
       "subdomains": 3,
       "live_hosts": 2,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_simplisafe": {
+      "name": "SimpliSafe Managed Bug Bounty Engagement",
+      "last_probed_utc": "2026-12-24T18:30:55.565131+00:00",
+      "subdomains": 2,
+      "live_hosts": 2,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_thetradedesk-mbb": {
+      "name": "The Trade Desk",
+      "last_probed_utc": "2026-12-24T18:30:55.565131+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 1,
+      "report_path": ""
+    },
+    "bugcrowd_arlo": {
+      "name": "Arlo Cash Rewards",
+      "last_probed_utc": "2026-12-24T18:30:55.565131+00:00",
+      "subdomains": 7,
+      "live_hosts": 6,
       "findings": 0,
       "report_path": ""
     }

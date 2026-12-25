@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "2026-12-23T10:25:56Z",
-      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-25T05:20:41.387173+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -76,8 +76,8 @@
     "hackerone_toolsforhumanity": {
       "name": "Tools for Humanity",
       "github_repo": "https://github.com/worldcoin/orb-core",
-      "pushed_at": "2026-12-01T17:03:37Z",
-      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-25T05:20:41.387173+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -86,8 +86,8 @@
     "hackerone_coinbase": {
       "name": "Coinbase",
       "github_repo": "https://github.com/coinbase/cb-mpc",
-      "pushed_at": "2026-12-17T17:54:21Z",
-      "last_scanned_utc": "2026-12-23T18:51:12.748763+00:00",
+      "pushed_at": "",
+      "last_scanned_utc": "2026-12-25T05:20:41.387173+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-24T18:30:55.565131+00:00",
+  "last_patrol_utc": "2026-12-25T05:20:41.387173+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -926,6 +926,30 @@
       "last_probed_utc": "2026-12-24T18:30:55.565131+00:00",
       "subdomains": 7,
       "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_grw-trading-fze-bug-bounty-program": {
+      "name": "GRW Trading FZE - Open Bug Bounty Program",
+      "last_probed_utc": "2026-12-25T05:20:41.387173+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_auth0-okta": {
+      "name": "Auth0 by Okta",
+      "last_probed_utc": "2026-12-25T05:20:41.387173+00:00",
+      "subdomains": 8,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_doctolib-public-bug-bounty-program": {
+      "name": "Doctolib",
+      "last_probed_utc": "2026-12-25T05:20:41.387173+00:00",
+      "subdomains": 2,
+      "live_hosts": 2,
       "findings": 0,
       "report_path": ""
     }

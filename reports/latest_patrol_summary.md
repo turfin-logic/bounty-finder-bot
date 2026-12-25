@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-25 05:20 UTC
+- **Run Time (UTC):** 2026-12-25 18:32 UTC
 - **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| GRW Trading FZE - Open Bug Bounty Program | YesWeHack | $3,000 | 0 | 0 | 0 / 0 | — |
-| Auth0 by Okta | Bugcrowd | $50,000 | 8 | 6 | 0 / 0 | — |
-| Doctolib | YesWeHack | $50,000 | 2 | 2 | 0 / 0 | — |
+| eToro Managed Bug Bounty Engagement | Bugcrowd | $15,000 | 2 | 0 | 0 / 0 | — |
+| OVHcloud | YesWeHack | $12,500 | 2 | 2 | 0 / 0 | — |
+| Atlassian | Bugcrowd | $12,000 | 8 | 8 | 0 / 1 | — |
 
 ## Top Priority Queue (Live)
 

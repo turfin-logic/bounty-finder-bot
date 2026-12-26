@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-25 18:32 UTC
+- **Run Time (UTC):** 2026-12-26 05:17 UTC
 - **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
@@ -8,17 +8,17 @@
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
-| Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 | — |
-| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 | — |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 (cached) | — |
+| Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
+| Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
 
 ## Top Web2 Attack-Surface Probes (`subfinder` + `httpx`)
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| eToro Managed Bug Bounty Engagement | Bugcrowd | $15,000 | 2 | 0 | 0 / 0 | — |
-| OVHcloud | YesWeHack | $12,500 | 2 | 2 | 0 / 0 | — |
-| Atlassian | Bugcrowd | $12,000 | 8 | 8 | 0 / 1 | — |
+| Trello | Bugcrowd | $12,000 | 7 | 3 | 0 / 0 | — |
+| Arc | HackerOne | $10,000 | 2 | 0 | 0 / 0 | — |
+| Etsy | Bugcrowd | $10,000 | 6 | 5 | 1 / 1 | `reports/etsy_high_report.md` |
 
 ## Top Priority Queue (Live)
 

@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-26 05:17 UTC
+- **Run Time (UTC):** 2026-12-26 17:31 UTC
 - **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Trello | Bugcrowd | $12,000 | 7 | 3 | 0 / 0 | — |
-| Arc | HackerOne | $10,000 | 2 | 0 | 0 / 0 | — |
-| Etsy | Bugcrowd | $10,000 | 6 | 5 | 1 / 1 | `reports/etsy_high_report.md` |
+| lululemon | Bugcrowd | $8,000 | 8 | 8 | 0 / 0 | — |
+| Skyscanner | Bugcrowd | $8,000 | 3 | 3 | 0 / 0 | — |
+| Vinted Bug Bounty | Bugcrowd | $8,000 | 10 | 6 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

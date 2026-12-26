@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-26T05:17:00.581497+00:00",
+  "last_patrol_utc": "2026-12-26T17:31:36.489679+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1000,6 +1000,30 @@
       "live_hosts": 5,
       "findings": 1,
       "report_path": "reports/etsy_high_report.md"
+    },
+    "bugcrowd_lululemon": {
+      "name": "lululemon",
+      "last_probed_utc": "2026-12-26T17:31:36.489679+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_skyscanner": {
+      "name": "Skyscanner",
+      "last_probed_utc": "2026-12-26T17:31:36.489679+00:00",
+      "subdomains": 3,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_vinted-uab-mbb": {
+      "name": "Vinted Bug Bounty",
+      "last_probed_utc": "2026-12-26T17:31:36.489679+00:00",
+      "subdomains": 10,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
     }
   }
 }

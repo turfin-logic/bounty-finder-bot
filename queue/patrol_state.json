@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-26T17:31:36.489679+00:00",
+  "last_patrol_utc": "2026-12-27T05:03:10.819190+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1022,6 +1022,30 @@
       "last_probed_utc": "2026-12-26T17:31:36.489679+00:00",
       "subdomains": 10,
       "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_monash-mbb": {
+      "name": "Monash University Bug Bounty",
+      "last_probed_utc": "2026-12-27T05:03:10.819190+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_openai-safety": {
+      "name": "Safety Bug Bounty",
+      "last_probed_utc": "2026-12-27T05:03:10.819190+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_backblaze": {
+      "name": "Backblaze",
+      "last_probed_utc": "2026-12-27T05:03:10.819190+00:00",
+      "subdomains": 3,
+      "live_hosts": 3,
       "findings": 0,
       "report_path": ""
     }

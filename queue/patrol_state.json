@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-27T05:03:10.819190+00:00",
+  "last_patrol_utc": "2026-12-27T17:54:53.778201+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1046,6 +1046,30 @@
       "last_probed_utc": "2026-12-27T05:03:10.819190+00:00",
       "subdomains": 3,
       "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_bolt-og": {
+      "name": "Bolt Technology O\u00dc",
+      "last_probed_utc": "2026-12-27T17:54:53.778201+00:00",
+      "subdomains": 3,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_flourish": {
+      "name": "Flourish",
+      "last_probed_utc": "2026-12-27T17:54:53.778201+00:00",
+      "subdomains": 5,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_intercom": {
+      "name": "Intercom",
+      "last_probed_utc": "2026-12-27T17:54:53.778201+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
       "findings": 0,
       "report_path": ""
     }

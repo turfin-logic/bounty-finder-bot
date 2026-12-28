@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-27T17:54:53.778201+00:00",
+  "last_patrol_utc": "2026-12-28T05:36:47.663157+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1070,6 +1070,30 @@
       "last_probed_utc": "2026-12-27T17:54:53.778201+00:00",
       "subdomains": 8,
       "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_octopus-og": {
+      "name": "Octopus",
+      "last_probed_utc": "2026-12-28T05:36:47.663157+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_plusgrade-mbb-public": {
+      "name": "Plusgrade Loyalty Public Program",
+      "last_probed_utc": "2026-12-28T05:36:47.663157+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_bitgo-mbb-og-public": {
+      "name": "BitGo Managed Public Bug Bounty Engagement",
+      "last_probed_utc": "2026-12-28T05:36:47.663157+00:00",
+      "subdomains": 4,
+      "live_hosts": 4,
       "findings": 0,
       "report_path": ""
     }

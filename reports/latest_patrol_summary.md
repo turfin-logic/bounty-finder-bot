@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-27 17:54 UTC
+- **Run Time (UTC):** 2026-12-28 05:36 UTC
 - **Active Priority Targets:** 131 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Bolt Technology OÜ | Bugcrowd | $6,500 | 3 | 3 | 0 / 0 | — |
-| Flourish | Bugcrowd | $6,000 | 5 | 5 | 0 / 0 | — |
-| Intercom | Bugcrowd | $6,000 | 8 | 7 | 0 / 0 | — |
+| Octopus | Bugcrowd | $6,000 | 1 | 1 | 0 / 0 | — |
+| Plusgrade Loyalty Public Program | Bugcrowd | $5,000 | 0 | 0 | 0 / 0 | — |
+| BitGo Managed Public Bug Bounty Engagement | Bugcrowd | $4,500 | 4 | 4 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

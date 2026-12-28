@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-28 05:36 UTC
-- **Active Priority Targets:** 131 (`0` new, `0` retired)
+- **Run Time (UTC):** 2026-12-28 22:11 UTC
+- **Active Priority Targets:** 131 (`0` new, `1` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Octopus | Bugcrowd | $6,000 | 1 | 1 | 0 / 0 | — |
-| Plusgrade Loyalty Public Program | Bugcrowd | $5,000 | 0 | 0 | 0 / 0 | — |
-| BitGo Managed Public Bug Bounty Engagement | Bugcrowd | $4,500 | 4 | 4 | 0 / 0 | — |
+| Credit Karma | HackerOne | $10,000 | 7 | 3 | 0 / 0 | — |
+| Certinia (formerly FinancialForce) | Bugcrowd | $4,500 | 1 | 0 | 0 / 0 | — |
+| ATG Public Bug Bounty Program | YesWeHack | $4,000 | 5 | 4 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

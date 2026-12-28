@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-28T05:36:47.663157+00:00",
+  "last_patrol_utc": "2026-12-28T22:11:29.028073+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1093,6 +1093,30 @@
       "name": "BitGo Managed Public Bug Bounty Engagement",
       "last_probed_utc": "2026-12-28T05:36:47.663157+00:00",
       "subdomains": 4,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_creditkarma": {
+      "name": "Credit Karma",
+      "last_probed_utc": "2026-12-28T22:11:29.028073+00:00",
+      "subdomains": 7,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "bugcrowd_financialforce": {
+      "name": "Certinia (formerly FinancialForce)",
+      "last_probed_utc": "2026-12-28T22:11:29.028073+00:00",
+      "subdomains": 1,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_atg-public-bug-bounty-program": {
+      "name": "ATG Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-28T22:11:29.028073+00:00",
+      "subdomains": 5,
       "live_hosts": 4,
       "findings": 0,
       "report_path": ""

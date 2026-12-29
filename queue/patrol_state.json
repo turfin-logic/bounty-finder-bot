@@ -66,8 +66,8 @@
     "bugcrowd_auth0-okta": {
       "name": "Auth0 by Okta",
       "github_repo": "https://github.com/auth0/auth0.js",
-      "pushed_at": "2026-12-23T10:25:56Z",
-      "last_scanned_utc": "2026-12-25T18:32:57.150747+00:00",
+      "pushed_at": "2026-12-29T09:38:32Z",
+      "last_scanned_utc": "2026-12-29T19:47:08.190670+00:00",
       "findings_total": 0,
       "critical_high": 0,
       "top_finding": null,
@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-29T06:36:25.144769+00:00",
+  "last_patrol_utc": "2026-12-29T19:47:08.190670+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1142,6 +1142,30 @@
       "last_probed_utc": "2026-12-29T06:36:25.144769+00:00",
       "subdomains": 1,
       "live_hosts": 1,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_gitlab": {
+      "name": "GitLab",
+      "last_probed_utc": "2026-12-29T19:47:08.190670+00:00",
+      "subdomains": 0,
+      "live_hosts": 0,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_yes-we-hack": {
+      "name": "YesWeHack",
+      "last_probed_utc": "2026-12-29T19:47:08.190670+00:00",
+      "subdomains": 4,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_fdj-united-online-betting-gaming-bug-bounty-program": {
+      "name": "FDJ United (Online Betting and Gaming) - Bug Bounty program",
+      "last_probed_utc": "2026-12-29T19:47:08.190670+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
       "findings": 0,
       "report_path": ""
     }

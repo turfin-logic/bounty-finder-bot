@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-28T22:11:29.028073+00:00",
+  "last_patrol_utc": "2026-12-29T06:36:25.144769+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1118,6 +1118,30 @@
       "last_probed_utc": "2026-12-28T22:11:29.028073+00:00",
       "subdomains": 5,
       "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_louis-vuitton-malletier-public-bug-bounty-program": {
+      "name": "Louis Vuitton Malletier - Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-29T06:36:25.144769+00:00",
+      "subdomains": 3,
+      "live_hosts": 3,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_datadome-bug-bounty": {
+      "name": "DataDome Bug Bounty",
+      "last_probed_utc": "2026-12-29T06:36:25.144769+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd": {
+      "name": "Programme de prime aux bogues du Gouvernement du Qu\u00e9bec",
+      "last_probed_utc": "2026-12-29T06:36:25.144769+00:00",
+      "subdomains": 1,
+      "live_hosts": 1,
       "findings": 0,
       "report_path": ""
     }

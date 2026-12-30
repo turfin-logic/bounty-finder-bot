@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-30 05:42 UTC
-- **Active Priority Targets:** 131 (`1` new, `2` retired)
+- **Run Time (UTC):** 2026-12-30 19:15 UTC
+- **Active Priority Targets:** 131 (`2` new, `3` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Epic Games | HackerOne | $10,000 | 8 | 2 | 0 / 0 | — |
-| Mon Espace Santé (MES) | YesWeHack | $8,000 | 8 | 4 | 0 / 0 | — |
-| 3DS OUTSCALE | YesWeHack | $5,000 | 6 | 5 | 0 / 0 | — |
+| Robinhood Markets Bounty | HackerOne | $10,000 | 8 | 5 | 0 / 0 | — |
+| Maya - Public Bug Bounty Program | YesWeHack | $5,000 | 8 | 7 | 0 / 0 | — |
+| OneDoc | YesWeHack | $5,000 | 4 | 4 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

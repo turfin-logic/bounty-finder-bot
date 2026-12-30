@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-30T05:42:04.777417+00:00",
+  "last_patrol_utc": "2026-12-30T19:15:23.192487+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1190,6 +1190,30 @@
       "last_probed_utc": "2026-12-30T05:42:04.777417+00:00",
       "subdomains": 6,
       "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_robinhood": {
+      "name": "Robinhood Markets Bounty",
+      "last_probed_utc": "2026-12-30T19:15:23.192487+00:00",
+      "subdomains": 8,
+      "live_hosts": 5,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_maya-public-bug-bounty-program": {
+      "name": "Maya - Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-30T19:15:23.192487+00:00",
+      "subdomains": 8,
+      "live_hosts": 7,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_onedoc-sa-bug-bounty-program": {
+      "name": "OneDoc",
+      "last_probed_utc": "2026-12-30T19:15:23.192487+00:00",
+      "subdomains": 4,
+      "live_hosts": 4,
       "findings": 0,
       "report_path": ""
     }

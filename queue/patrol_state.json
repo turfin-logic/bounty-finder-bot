@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-29T19:47:08.190670+00:00",
+  "last_patrol_utc": "2026-12-30T05:42:04.777417+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1166,6 +1166,30 @@
       "last_probed_utc": "2026-12-29T19:47:08.190670+00:00",
       "subdomains": 8,
       "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "hackerone_epicgames": {
+      "name": "Epic Games",
+      "last_probed_utc": "2026-12-30T05:42:04.777417+00:00",
+      "subdomains": 8,
+      "live_hosts": 2,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_mon-espace-sante-mes": {
+      "name": "Mon Espace Sant\u00e9 (MES)",
+      "last_probed_utc": "2026-12-30T05:42:04.777417+00:00",
+      "subdomains": 8,
+      "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_outscale": {
+      "name": "3DS OUTSCALE",
+      "last_probed_utc": "2026-12-30T05:42:04.777417+00:00",
+      "subdomains": 6,
+      "live_hosts": 5,
       "findings": 0,
       "report_path": ""
     }

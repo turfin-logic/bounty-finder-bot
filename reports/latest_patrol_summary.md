@@ -1,14 +1,14 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-29 19:47 UTC
-- **Active Priority Targets:** 131 (`1` new, `1` retired)
+- **Run Time (UTC):** 2026-12-30 05:42 UTC
+- **Active Priority Targets:** 131 (`1` new, `2` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
 
 ## Top Scanned Code Repositories
 
 | Protocol | Platform | Reward Pool | KYC | Repo | Critical/High Hits | Report |
 |---|---|---:|:---:|---|---:|---|
-| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 | — |
+| Auth0 by Okta | Bugcrowd | $50,000 | No | https://github.com/auth0/auth0.js | 0 / 0 (cached) | — |
 | Tools for Humanity | HackerOne | $10,000 | No | https://github.com/worldcoin/orb-core | 0 / 0 (cached) | — |
 | Coinbase | HackerOne | $10,000 | No | https://github.com/coinbase/cb-mpc | 0 / 0 (cached) | — |
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| GitLab | HackerOne | $10,000 | 0 | 0 | 0 / 0 | — |
-| YesWeHack | YesWeHack | $15,000 | 4 | 4 | 0 / 0 | — |
-| FDJ United (Online Betting and Gaming) - Bug Bounty program | YesWeHack | $15,000 | 8 | 8 | 0 / 0 | — |
+| Epic Games | HackerOne | $10,000 | 8 | 2 | 0 / 0 | — |
+| Mon Espace Santé (MES) | YesWeHack | $8,000 | 8 | 4 | 0 / 0 | — |
+| 3DS OUTSCALE | YesWeHack | $5,000 | 6 | 5 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

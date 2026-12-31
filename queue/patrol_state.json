@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-30T19:15:23.192487+00:00",
+  "last_patrol_utc": "2026-12-31T05:43:38.316003+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1214,6 +1214,30 @@
       "last_probed_utc": "2026-12-30T19:15:23.192487+00:00",
       "subdomains": 4,
       "live_hosts": 4,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_paddle-com-public-bug-bounty-program": {
+      "name": "Paddle.com Public Bug Bounty Program",
+      "last_probed_utc": "2026-12-31T05:43:38.316003+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_swiss-post": {
+      "name": "Swiss Post",
+      "last_probed_utc": "2026-12-31T05:43:38.316003+00:00",
+      "subdomains": 6,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_harman-international-public-bug-bounty": {
+      "name": "Harman International Lifestyle Products & Services",
+      "last_probed_utc": "2026-12-31T05:43:38.316003+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
       "findings": 0,
       "report_path": ""
     }

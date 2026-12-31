@@ -1,8 +1,8 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-31 05:43 UTC
-- **Active Priority Targets:** 131 (`0` new, `1` retired)
-- **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (36)
+- **Run Time (UTC):** 2026-12-31 19:40 UTC
+- **Active Priority Targets:** 129 (`0` new, `3` retired)
+- **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (34)
 
 ## Top Scanned Code Repositories
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Paddle.com Public Bug Bounty Program | YesWeHack | $5,000 | 8 | 8 | 0 / 0 | — |
-| Swiss Post | YesWeHack | $5,000 | 6 | 6 | 0 / 0 | — |
-| Harman International Lifestyle Products & Services | YesWeHack | $4,000 | 8 | 8 | 0 / 0 | — |
+| MediaMarktSaturn Bug Bounty Program | YesWeHack | $4,000 | 8 | 8 | 0 / 0 | — |
+| DANA Bug Bounty Program | YesWeHack | $3,000 | 2 | 2 | 0 / 0 | — |
+| VINCI SA - Public program | YesWeHack | $3,000 | 8 | 8 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

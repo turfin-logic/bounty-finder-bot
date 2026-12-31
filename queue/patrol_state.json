@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-31T05:43:38.316003+00:00",
+  "last_patrol_utc": "2026-12-31T19:40:40.356406+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -348,7 +348,7 @@
     "YesWeHack": {
       "source": "YesWeHack",
       "status": "ok",
-      "count": 36,
+      "count": 34,
       "detail": ""
     }
   },
@@ -1236,6 +1236,30 @@
     "yeswehack_harman-international-public-bug-bounty": {
       "name": "Harman International Lifestyle Products & Services",
       "last_probed_utc": "2026-12-31T05:43:38.316003+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_mediamarktsaturn-bug-bounty-program": {
+      "name": "MediaMarktSaturn Bug Bounty Program",
+      "last_probed_utc": "2026-12-31T19:40:40.356406+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_dana-bug-bounty-program": {
+      "name": "DANA Bug Bounty Program",
+      "last_probed_utc": "2026-12-31T19:40:40.356406+00:00",
+      "subdomains": 2,
+      "live_hosts": 2,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_vincisa-public-program": {
+      "name": "VINCI SA - Public program",
+      "last_probed_utc": "2026-12-31T19:40:40.356406+00:00",
       "subdomains": 8,
       "live_hosts": 8,
       "findings": 0,

@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2026-12-31 19:40 UTC
-- **Active Priority Targets:** 129 (`0` new, `3` retired)
+- **Run Time (UTC):** 2027-01-01 06:02 UTC
+- **Active Priority Targets:** 129 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (34)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| MediaMarktSaturn Bug Bounty Program | YesWeHack | $4,000 | 8 | 8 | 0 / 0 | — |
-| DANA Bug Bounty Program | YesWeHack | $3,000 | 2 | 2 | 0 / 0 | — |
-| VINCI SA - Public program | YesWeHack | $3,000 | 8 | 8 | 0 / 0 | — |
+| HARMAN International - Web Applications | YesWeHack | $2,500 | 8 | 8 | 0 / 0 | — |
+| BookBeat | YesWeHack | $2,000 | 6 | 6 | 0 / 0 | — |
+| Dossier Medical Partagé Bug Bounty Program | YesWeHack | $2,000 | 8 | 0 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

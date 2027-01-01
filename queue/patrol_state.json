@@ -313,7 +313,7 @@
       "report_path": "reports/marinade_finance_critical_report.md"
     }
   },
-  "last_patrol_utc": "2026-12-31T19:40:40.356406+00:00",
+  "last_patrol_utc": "2027-01-01T06:02:24.789034+00:00",
   "source_statuses": {
     "Cantina": {
       "source": "Cantina",
@@ -1262,6 +1262,30 @@
       "last_probed_utc": "2026-12-31T19:40:40.356406+00:00",
       "subdomains": 8,
       "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_harman-international-web-applications": {
+      "name": "HARMAN International - Web Applications",
+      "last_probed_utc": "2027-01-01T06:02:24.789034+00:00",
+      "subdomains": 8,
+      "live_hosts": 8,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_bookbeat": {
+      "name": "BookBeat",
+      "last_probed_utc": "2027-01-01T06:02:24.789034+00:00",
+      "subdomains": 6,
+      "live_hosts": 6,
+      "findings": 0,
+      "report_path": ""
+    },
+    "yeswehack_dossier-medical-partage-program": {
+      "name": "Dossier Medical Partag\u00e9 Bug Bounty Program",
+      "last_probed_utc": "2027-01-01T06:02:24.789034+00:00",
+      "subdomains": 8,
+      "live_hosts": 0,
       "findings": 0,
       "report_path": ""
     }

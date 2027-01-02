@@ -1,7 +1,7 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2027-01-01 19:38 UTC
-- **Active Priority Targets:** 129 (`0` new, `1` retired)
+- **Run Time (UTC):** 2027-01-02 05:33 UTC
+- **Active Priority Targets:** 129 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (34)
 
 ## Top Scanned Code Repositories
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Moneybox Bug Bounty | YesWeHack | $2,000 | 6 | 6 | 0 / 0 | — |
-| Swapcard | YesWeHack | $2,000 | 8 | 8 | 0 / 0 | — |
-| ZECIBLE PUBLIC BUG BOUNTY PROGRAM | YesWeHack | $2,000 | 8 | 8 | 0 / 0 | — |
+| Ooredoo QPSC - Customer Portal Bug Bounty Program | YesWeHack | $1,500 | 5 | 5 | 0 / 0 | — |
+| Santé Publique France Bug Bounty Program | YesWeHack | $1,500 | 8 | 8 | 0 / 0 | — |
+| Spotify | HackerOne | $10,000 | 12 | 4 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 

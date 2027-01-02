@@ -1,6 +1,6 @@
 # BountyFinder Autonomous Patrol Summary
 
-- **Run Time (UTC):** 2027-01-02 05:33 UTC
+- **Run Time (UTC):** 2027-01-02 18:02 UTC
 - **Active Priority Targets:** 129 (`0` new, `0` retired)
 - **Source Health:** `Cantina`=ok (10) | `Code4rena`=no_results (0) | `Immunefi`=ok (5) | `HackerOne`=ok (40) | `Bugcrowd`=ok (40) | `YesWeHack`=ok (34)
 
@@ -16,9 +16,9 @@
 
 | Program | Platform | Max Reward | Subdomains | Live Hosts | Candidates | Report |
 |---|---|---:|---:|---:|---:|---|
-| Ooredoo QPSC - Customer Portal Bug Bounty Program | YesWeHack | $1,500 | 5 | 5 | 0 / 0 | — |
-| Santé Publique France Bug Bounty Program | YesWeHack | $1,500 | 8 | 8 | 0 / 0 | — |
-| Spotify | HackerOne | $10,000 | 12 | 4 | 0 / 0 | — |
+| Spotify | HackerOne | $10,000 | 8 | 4 | 0 / 0 | — |
+| Airbnb | HackerOne | $10,000 | 9 | 5 | 0 / 0 | — |
+| Eternal | HackerOne | $10,000 | 8 | 3 | 0 / 0 | — |
 
 ## Top Priority Queue (Live)
 
